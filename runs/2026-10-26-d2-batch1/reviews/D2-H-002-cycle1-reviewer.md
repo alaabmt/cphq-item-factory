@@ -1,0 +1,11 @@
+ITEM ID: D2-H-002
+R1: PASS - An expert can predict "show the current process as it really works" from the stem and lead-in. "At this stage" is slightly loose but "at the start" anchors it. - Optional: write "at the start" into the lead-in as well, for example "At the start of the project, what is the PRIMARY purpose...".
+R2: FAIL - Convergence cue. The key (A) is nearly parallel to D ("show the actual steps" vs "show the ideal steps"). It also shares "To show the" with C and "process" with B and D. A candidate can find the key by picking the option that overlaps most with the others. Lengths are balanced (about 8-9 words each) and there are no absolutes or negatives, so those cues are not present. B ("identify...") is the only option with a different verb structure. - Rewrite the distractors so they do not mirror the key's wording. Vary the verb and structure and do not reuse "show the ... steps". Keep the options parallel in length and category.
+R3: PASS - With the scenario deleted, the question is still answerable as a pure Recall item. The scenario is one short sentence, so there is no excess reading load.
+R4: PASS - Mapping the actual (current-state) steps and handoffs is the standard first use of a process map in improvement work (IHI, Lean/Six Sigma). The distractors are not correct: root-cause analysis uses other tools, an org chart shows reporting lines, and the ideal future-state map comes later. There are no time-sensitive US facts.
+R5: N/A - Not a FIRST/NEXT item.
+R6: FAIL - C: "reporting lines between the clinic's departments" describes an organizational chart, not an improvement or process tool. It is off-topic and not credible, and fewer than about 5% of partly prepared candidates would choose it. Replace C with a credible quality purpose, for example "to set the measurable aim for the project" or "to select the performance measures". B and D are credible. D is a good distractor because it is a future-state map. A is the key.
+R7: PASS - Generic concept with no resemblance to a known CPHQ or exam-dump item.
+R8: PASS - Plain English. "Handoffs" is standard quality-improvement vocabulary. No cultural or profession bias.
+OVERALL: REVISE
+ROUTE TO: writer-distractors
