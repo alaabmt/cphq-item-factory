@@ -8,3 +8,4 @@ D2-F-003 | 2.F | Staff resistance to a new process: engage frontline staff to id
 D2-D-004 | 2.D | Improvement team stalled with overlapping tasks and scope creep: revisit and clarify the charter (scope, roles, deliverables) | none
 D2-K-005 | 2.K | To judge whether improvement is sustained, review the measure over time on a run or control chart rather than a single before/after comparison | none
 D2-G-001 | 2.G | After a small PDSA test cycle ends, compare observed results with the predictions made in Plan (Study phase) before deciding to adopt, adapt or abandon | none
+D2-H-002 | 2.H | Primary purpose of a process map (flowchart) at project start: show the actual current steps and handoffs | none
