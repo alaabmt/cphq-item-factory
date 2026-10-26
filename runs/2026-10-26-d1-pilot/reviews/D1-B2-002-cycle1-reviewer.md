@@ -1,0 +1,11 @@
+ITEM ID: D1-B2-002
+R1: PASS - From the stem and lead-in alone, an expert can predict the answer: validate the findings and explore the causes before choosing any action. - No fix needed.
+R2: PASS - Option lengths are balanced (about 11, 11, 13 and 11 words), and the key is not the longest. No grammar cue, absolutes, "all/none of the above", or negative lead-in. All options are quality actions, so they are homogeneous. "Results" appears in B and D, but this is not a distinctive clang cue. - No fix needed.
+R3: PASS - With the scenario deleted, "What should the specialist do next?" cannot be answered. The item needs the survey context and the low-scoring dimensions, so it works at Application level. - No fix needed.
+R4: PASS - The key is consistent with doctrine. Survey results should be validated and understood through root-cause discussion with the people involved before an action plan or system change. "Nonpunitive response to errors" and "speak up" are standard patient safety culture dimensions (AHRQ-style). A 78% response rate is adequate, so there is no data or calculation error. There are no time-sensitive US facts. - No fix needed.
+R5: PASS - The stem states that analysis and comparison with the network average are done, which sets the starting point. The step-lock sentence sits mid-stem and does not say whether results have been shared with leaders. - Optional: end the lock with "Results have not yet been shared with anyone," so that B and D are separated more clearly. Red-team should check B against D for two defensible keys.
+R6: PASS - A (anonymous reporting system), B (escalate to executives) and C (improvement plan with targets) are all credible quality actions. Each is a plausible premature step that partly prepared candidates would pick, and I estimate more than 5% for each. None is a banned type. - Minor note on C: it repeats "two low-scoring areas" from the stem, which may make it slightly more attractive. This is acceptable.
+R7: PASS - The item is a generic "validate before acting" sequencing concept. I do not suspect it of copying a known or dump item.
+R8: PASS - The language is plain, there are no idioms or undefined acronyms, and the setting is neutral. The 78% response rate is a mild distractor detail but causes no fairness problem. - No fix needed.
+OVERALL: PASS
+ROUTE TO: none
